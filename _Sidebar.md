@@ -1,5 +1,6 @@
 * [Introduction](Home)
 * [Installation](Installation)
+  * [What is manifest.json](Manifest)
 * [How to use](How-to-use)
     * [How to edit tractparams.csv](How-to-edit-tractparams.csv)
 * [Parameter recommendation](Parameter-recommendations)
@@ -11,4 +12,4 @@
     * [Siemens 2012 SS](Siemens-2012-SS)
     * [Philips 2017 SS](Philips-2017)
 * [Reporting and citation](reporting-citation)
-* [TO-DO](TO-DO) 
+* [TO-DO](TO-DO)
