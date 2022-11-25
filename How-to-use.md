@@ -36,7 +36,7 @@ Create the folder (`mkdir $basedir/input/dwi`) and paste the file inside.
 ### fs
 Create the folder (`mkdir $basedir/input/fs`) and paste the file inside.
 
-`fs.zip` file coming from freesurfer container output. See home page, it can be created/extended manually.
+`fs.zip` file coming from anatroi container output. It can be created/extended manually.
 
 ### tractparams
 Create the folder (`mkdir $basedir/input/tractparams`) and paste the file inside.
@@ -158,7 +158,7 @@ This is the detailed explanation of each variable:
     * "type": "number"
 
 
-## How to run (only applies to containers)
+## How to run
 
 Once you have the folder structure with all the correct files and you have created your config file, you can execute the Docker container with the following command:
 ```
