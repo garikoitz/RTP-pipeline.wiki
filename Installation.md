@@ -1,6 +1,6 @@
 # Installation Procedure
 
-There are four ways to run (and hence install) RTP:
+There are four ways to run (and hence install) RTP-pipeline:
 
 ## Docker container
 * Install a docker client in your machine
