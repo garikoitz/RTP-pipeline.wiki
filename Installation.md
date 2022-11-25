@@ -6,13 +6,8 @@ There are four ways to run (and hence install) RTP:
 * Install a docker client in your machine
 * Launch these commands:
 ```
-docker pull garikoitz/anatrois
-docker pull garikoitz/rtppreproc
 docker pull garikoitz/rtp-pipeline
 ```
-
-### Notes about Docker in Windows
-(Mengxing please edit this)
 
 ## Singularity
 Follow [this instructions](https://github.com/singularityhub/docker2singularity) for converting Dockers to singularity.
@@ -23,7 +18,7 @@ What we usually do to create singularity images is:
 * Module add `<latest singularity version>` (check writing `module avail` in the command line)
 * `$ mkdir path/to/where/you/want/to/store/your_singularity_images`
 * `$ cd path/to/where/you/want/to/store/your_singularity_images`
-* `$ singularity ./nameOfContainer_versionOfContainer.sif docker://garikoitz/nameOfContainer:versionOfContainer`
+* `$ singularity ./rtp-pipeline_<version>.sif docker://garikoitz/rtp-pipeline:<version>`
 
 ## As part of the Flywheel platform
 * Requires a paid Flywheel account, usually provided by your institution.
