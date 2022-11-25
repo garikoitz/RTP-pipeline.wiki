@@ -6,7 +6,7 @@ There are four ways to run (and hence install) RTP:
 * Install a docker client in your machine
 * Launch these commands:
 ```
-docker pull garikoitz/rtp-pipeline
+docker pull garikoitz/rtp-pipeline:<version>
 ```
 
 ## Singularity
