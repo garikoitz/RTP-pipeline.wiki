@@ -45,7 +45,7 @@ Check the [How to use](https://github.com/garikoitz/RTP-pipeline/wiki/How-to-use
 RTP-pipeline uses parts of these tools (depending on the selected options):
 1. [mrTrix](https://www.mrtrix.org/)
 2. [mrVista, mrDiffusion and AFQ](https://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software#VISTALAB_Tools) 
-3. [Ensemble Tractography (ET)] (https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004692)
+3. [Ensemble Tractography (ET)](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004692)
 4. [LiFE](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180802/)/[SIFT2](https://pubmed.ncbi.nlm.nih.gov/26163802/)
 
 
