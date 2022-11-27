@@ -14,11 +14,11 @@ if it is required (because we want to create the ROIs manually, for example) it 
 2. a folder called `ROIs`: in this folder all the binary nifti ROIs will be stored.
 
 Main components of the container:
-1. Freesurfer 6 dev version (will be updated to 7 when available) (add link and citation)
-2. Hippocampal and Thalamic segmentation (add link and citation)
-3. Neuropythy (add link and citation)
-4. Cerebellum atlas (add link and citation)
-5. Mori atlas ROIs (add link and citation)
+1. [Freesurfer](https://freesurfer.net/) 7.3
+2. [Hippocampal](https://surfer.nmr.mgh.harvard.edu/fswiki/HippocampalSubfields) and [Thalamic](https://freesurfer.net/fswiki/ThalamicNuclei) segmentation 
+3. [Neuropythy](https://github.com/noahbenson/neuropythy)
+4. [Cerebellum](https://www.diedrichsenlab.org/imaging/suit.htm) atlas 
+5. [Mori atlas](https://www.elsevier.com/books/mri-atlas-of-human-white-matter/mori/978-0-444-51741-8) ROIs
 
 
 
@@ -43,10 +43,10 @@ This container does the tracking, and obtains the metrics and the profiles.
 Check the [How to use](https://github.com/garikoitz/RTP-pipeline/wiki/How-to-use) section for a description of inputs and outputs.
 
 RTP-pipeline uses parts of these tools (depending on the selected options):
-1. mrTrix 3  (add link and citation)
-2. mrVista, mrDiffusion and AFQ (vistalab's Vistasoft) (add link and citation)
-3. Ensemble Tractography (ET)  (add link and citation)
-4. LiFE/SIFT2(TODO)  (add link and citation)/(add link and citation)
+1. [mrTrix](https://www.mrtrix.org/)
+2. [mrVista, mrDiffusion and AFQ](https://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software#VISTALAB_Tools) 
+3. [Ensemble Tractography (ET)] (https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004692)
+4. [LiFE](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180802/)/[SIFT2](https://pubmed.ncbi.nlm.nih.gov/26163802/)
 
 
 
