@@ -30,9 +30,9 @@ This container does the dMRI data preprocessing.
 **Output:** Preprocessed and anatomically aligned dMRI images.
 
 Main components:
-1. mrTrix (add link and citation)
-2. FSL (add link and citation)
-3. ANTs (add link and citation)
+1. [mrTrix](https://www.mrtrix.org/)
+2. [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki)
+3. [ANTs](http://stnava.github.io/ANTs/)
 
 
 
