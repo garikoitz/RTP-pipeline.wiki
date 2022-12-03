@@ -181,7 +181,7 @@ singularity run -e --no-home \
 ```
 
 
-## Output files (todo, it can change)
+## Output files
 There will be a big `.zip` file with all the outputs, and a bunch of other files:
 * RTP_Output_afq_(datestamp).zip: the whole output from the pipeline, zipped.
 * afq_(datestamp).mat: the classical afq Matlab struct.
