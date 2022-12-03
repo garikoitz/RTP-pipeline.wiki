@@ -54,8 +54,7 @@ RTP-pipeline uses parts of these tools (depending on the selected options):
 ## More documentation
 * [Installation](https://github.com/garikoitz/RTP-pipeline/wiki/Installation)
 * [How to use](https://github.com/garikoitz/RTP-pipeline/wiki/How-to-use)
-* [Parameter recommendations](https://github.com/garikoitz/RTP-pipeline/wiki/Parameter-recommendations): differences in acquisition sequences or subject populations require to use different parameters, in this page we collect the parameters and pipeline versions we used for better results.
 * [Reporting and citation](reporting-citation) In this wiki page we include examples of how to report and cite RTP and all the included tools, it will change depending on the selected tools.
-* [TO-DO list](https://github.com/garikoitz/RTP-pipeline/wiki/TO-DO)
+
 
 [Parameter-recommendations](https://github.com/garikoitz/RTP-pipeline/wiki/Parameter-recommendations)
