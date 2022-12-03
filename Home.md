@@ -56,5 +56,3 @@ RTP-pipeline uses parts of these tools (depending on the selected options):
 * [How to use](https://github.com/garikoitz/RTP-pipeline/wiki/How-to-use)
 * [Reporting and citation](reporting-citation) In this wiki page we include examples of how to report and cite RTP and all the included tools, it will change depending on the selected tools.
 
-
-[Parameter-recommendations](https://github.com/garikoitz/RTP-pipeline/wiki/Parameter-recommendations)
