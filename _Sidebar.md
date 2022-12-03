@@ -3,6 +3,6 @@
   
 * [How to use](How-to-use)
     * [How to edit tractparams.csv](How-to-edit-tractparams.csv)
-    * [What is manifest.json](Manifest)
+    * [How to edit config.json](config-json-file)
 * [Reporting and citation](reporting-citation)
 
