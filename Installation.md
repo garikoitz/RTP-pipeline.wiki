@@ -2,24 +2,15 @@
 
 There are four ways to run (and hence install) RTP-pipeline:
 
-## Docker container
-* Install a docker client in your machine
-* Launch these commands:
+## Docker
 ```
 docker pull garikoitz/rtp-pipeline:<version>
 ```
 
 ## Singularity
-Follow [this instructions](https://github.com/singularityhub/docker2singularity) for converting Dockers to singularity.
-Our containers have been tested in Singularity, usually no further adjustments are required, but it can depend on Singularity installation specifics.
-
-What we usually do to create singularity images is:
-* Login to the HPC Cluster
-* Module add `<latest singularity version>` (check writing `module avail` in the command line)
-* `$ mkdir path/to/where/you/want/to/store/your_singularity_images`
-* `$ cd path/to/where/you/want/to/store/your_singularity_images`
-* `$ singularity ./rtp-pipeline_<version>.sif docker://garikoitz/rtp-pipeline:<version>`
-
+```
+singularity rtp-pipeline_<version>.sif docker://garikoitz/rtp-pipeline:<version>
+```
 ## As part of the Flywheel platform
 * Requires a paid Flywheel account, usually provided by your institution.
 * If not available in the drop-down analysis gear list, ask your administration to install it.
