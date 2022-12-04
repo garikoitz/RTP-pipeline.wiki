@@ -11,6 +11,7 @@ docker pull garikoitz/rtp-pipeline:<version>
 ```
 singularity rtp-pipeline_<version>.sif docker://garikoitz/rtp-pipeline:<version>
 ```
+For Docker and Singularity, to know the latest version, check our [Docker Hub](https://registry.hub.docker.com/u/garikoitz)
 ## As part of the Flywheel platform
 * Requires a paid Flywheel account, usually provided by your institution.
 * If not available in the drop-down analysis gear list, ask your administration to install it.
